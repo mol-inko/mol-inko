@@ -1,16 +1,42 @@
-## Hi there 👋
+# 麻小尉 · 项目作品集
 
-<!--
-**mol-inko/mol-inko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **TCG 生态实践者 + 能把产品做出来的开发者**
+> 2027 届本科 · 上海第二工业大学 · 数字媒体技术
 
-Here are some ideas to get you started:
+我做的事情有两件：**深入一个 TCG 生态**，以及**把它变成能用的产品**。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 竞技场酒吧 · TCG 赛事与天梯数据平台
+
+**线上运行中** → http://106.14.24.65:8787/
+
+《符文战场》玩家的工具箱与赛事平台：天梯排位、赛事记录、卡牌与规则数据、移动端 PWA。
+一个人完成数据、后端、前端、部署与运维。
+
+`Node.js 22` · `node:sqlite` · `零构建前端` · `nginx / systemd`
+**1,506 张卡牌 / 3,469 条规则 / 58 位传奇** · **73 个测试文件** · 改错 30 秒内可回滚
+
+---
+
+## 星骸残响 · 2D 肉鸽卡牌
+
+**网页版已上线（手机可玩）** → https://star-echo.pages.dev
+
+原创「**同步率 / 暴走**」资源机制的 2D 肉鸽卡牌：输出越高越容易失控，用会暴走的驱动铠打牌。
+完整战斗状态机、程序化美术，Unity 桌面 demo + 网页版双形态交付。
+
+`Unity C#` · `程序化美术（全代码绘制）` · `SDXL / Flux` · `Cloudflare Pages`
+
+---
+
+## 在 TCG 生态里
+
+- 《符文战场》**官方金牌导师**（玩家导师做起），已报名官方裁判考试
+- 赛事：宁波区域公开赛 **第 25 名** · 第二赛季区域公开赛 **第 43 名** · 城市挑战赛上海站 **第 7 名** · 第一赛季全国公开赛 **第 157 名**
+- 创立并主持校桌游社；ChinaJoy 快闪活动与门店新人教学
+
+---
+
+**联系**：1163217085@qq.com
+**作品集**：[mol-inko/projects-portfolio](https://github.com/mol-inko/projects-portfolio)
